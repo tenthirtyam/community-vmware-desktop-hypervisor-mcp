@@ -6,6 +6,8 @@ updates:
     directory: /.github/workflows
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: chore(gh)
       include: scope
@@ -21,6 +23,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: chore(deps)
       include: scope
@@ -48,6 +52,8 @@ updates:
     directory: /.github/workflows
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: chore(docs)
       include: scope
